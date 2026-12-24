@@ -20,4 +20,4 @@ Palette: `#2B2128` outline · `#FFC9D4` body · `#F28C93` snout · `#FFFFFF` dar
 - `v2/` — earlier iteration
 - `v3-fine/` — 32×32 fine-line (1px) version
 
-The extension ships `icons/icon16.png`, `icons/icon48.png`, `icons/icon128.png`, generated from `gif-of-piggy-256.png` with nearest-neighbour scaling (256 is a multiple of 16, so the pixel grid stays crisp).
+The extension ships 11 sizes in `icons/` (16, 20, 24, 28, 32, 40, 48, 64, 96, 128, 256 px), generated from `gif-of-piggy-256.png` with nearest-neighbour scaling and registered in `manifest.json` so the browser can pick a pixel-exact icon at 100%–200% display scaling.
